@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.HotelPelusa" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Pantalla de inicio del sistema (Android 12+): mismo fondo que el splash propio -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/crema_fondo</item>
+
+        <!-- Barra de estado a juego con el Toolbar.
+             DrawerLayout con fitsSystemWindows pinta la suya con android:colorPrimaryDark,
+             no con statusBarColor, asi que hacen falta los dos. -->
+        <item name="android:statusBarColor">@color/burdeos_oscuro</item>
+        <item name="android:colorPrimaryDark">@color/burdeos_oscuro</item>
+
+
+        <!-- PALETA -->
+        <item name="colorPrimary">@color/burdeos</item>
+        <item name="colorPrimaryVariant">@color/burdeos_oscuro</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <item name="colorSecondary">@color/oro_viejo</item>
+        <item name="colorOnSecondary">@color/gris_texto</item>
+
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/gris_texto</item>
+
+        <!-- CONTROLES -->
+        <item name="colorControlNormal">@color/gris_suave</item>
+        <item name="colorControlActivated">@color/burdeos</item>
+        <item name="colorAccent">@color/burdeos</item>
+        <item name="colorControlHighlight">#33B08D3F</item>
+
+        <!-- FIX CRÍTICO -->
+        <item name="switchStyle">@style/Widget.MaterialComponents.CompoundButton.Switch</item>
+
+        <!-- TEXTINPUT -->
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+
+
+    </style>
+</resources>

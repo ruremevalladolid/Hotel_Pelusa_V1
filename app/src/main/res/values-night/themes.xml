@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.HotelPelusa" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Colores principales (modo noche) -->
+        <item name="colorPrimary">@color/burdeos_claro</item>
+        <item name="colorPrimaryVariant">@color/burdeos</item>
+        <item name="colorOnPrimary">@color/gris_texto</item>
+
+        <!-- Secundarios -->
+        <item name="colorSecondary">@color/oro_claro</item>
+        <item name="colorOnSecondary">@color/gris_texto</item>
+
+        <!-- Material obligatorio -->
+        <item name="colorSurface">#121212</item>
+        <item name="colorOnSurface">@android:color/white</item>
+
+    </style>
+</resources>

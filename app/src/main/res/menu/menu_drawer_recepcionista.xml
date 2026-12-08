@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_perfil"
+            android:icon="@drawable/ic_menu_perfil"
+            android:title="@string/menu_consultar_editar_perfil" />
+
+        <item
+            android:id="@+id/nav_ocupacion"
+            android:icon="@drawable/ic_menu_ocupacion"
+            android:title="@string/menu_ocupacion_hotel" />
+
+        <item
+            android:id="@+id/nav_huespedes"
+            android:icon="@drawable/ic_menu_huespedes"
+            android:title="@string/menu_listado_huespedes" />
+
+        <item
+            android:id="@+id/nav_reservas"
+            android:icon="@drawable/ic_menu_reservas"
+            android:title="@string/menu_anadir_reservas" />
+
+        <item
+            android:id="@+id/nav_encuestas"
+            android:icon="@drawable/ic_menu_encuestas"
+            android:title="@string/menu_consultar_encuestas" />
+
+        <item
+            android:id="@+id/nav_check_out"
+            android:icon="@drawable/ic_menu_check_out"
+            android:title="@string/menu_realizar_salidas" />
+
+        <item
+            android:id="@+id/nav_check_in"
+            android:icon="@drawable/ic_menu_check_in"
+            android:title="@string/menu_realizar_entradas" />
+    </group>
+
+    <item android:title="@string/menu_opciones_salida">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_menu_logout"
+                android:title="@string/menu_cerrar_sesion" />
+        </menu>
+    </item>
+
+</menu>

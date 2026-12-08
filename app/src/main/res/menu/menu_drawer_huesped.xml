@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_perfil"
+            android:icon="@drawable/ic_menu_perfil"
+            android:title="@string/menu_consultar_editar_perfil" />
+
+        <item
+            android:id="@+id/nav_add_reservas"
+            android:icon="@drawable/ic_menu_reservas"
+            android:title="@string/menu_adicionar_reservas" />
+
+        <item
+            android:id="@+id/nav_check_status_realizadas"
+            android:icon="@drawable/ic_menu_lista_reservas"
+            android:title="@string/menu_chequear_estado_reservas" />
+
+        <item
+            android:id="@+id/nav_tareas_adicionales"
+            android:icon="@drawable/ic_menu_solicitar"
+            android:title="@string/menu_solicitar_tareas_adicionales" />
+
+        <item
+            android:id="@+id/nav_realizar_encuestas_al_hotel"
+            android:icon="@drawable/ic_menu_encuestas"
+            android:title="@string/menu_realizar_encuestas" />
+
+    </group>
+
+    <item android:title="@string/menu_opciones_salida">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_menu_logout"
+                android:title="@string/menu_cerrar_sesion" />
+        </menu>
+    </item>
+
+</menu>
