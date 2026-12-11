@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_consultar_huespedes"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF9E8"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/txt_titulo_listado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo_listado_huespedes"
+        android:textColor="#B22222"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:layout_marginBottom="15dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rc_huespedes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:dividerHeight="6dp"
+        android:divider="#DDDDDD" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_volver_listado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/burdeos"
+        android:text="@string/btn_volver_mayus_huespedes"
+        android:textColor="#FFF" />
+
+</LinearLayout>

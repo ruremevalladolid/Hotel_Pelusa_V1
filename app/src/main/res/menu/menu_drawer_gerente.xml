@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_perfil"
+            android:icon="@drawable/ic_menu_perfil"
+            android:title="@string/menu_consultar_editar_perfil" />
+
+        <item
+            android:id="@+id/nav_ocupacion"
+            android:icon="@drawable/ic_menu_ocupacion"
+            android:title="@string/menu_ocupacion_hotel" />
+
+        <item
+            android:id="@+id/nav_huespedes"
+            android:icon="@drawable/ic_menu_huespedes"
+            android:title="@string/menu_listado_huespedes" />
+
+        <item
+            android:id="@+id/nav_tareas"
+            android:icon="@drawable/ic_menu_tareas"
+            android:title="@string/menu_tareas_pendientes" />
+
+        <item
+            android:id="@+id/nav_encuestas"
+            android:icon="@drawable/ic_menu_encuestas"
+            android:title="@string/menu_consultar_encuestas" />
+
+        <item
+            android:id="@+id/nav_empleados"
+            android:icon="@drawable/ic_menu_empleados"
+            android:title="@string/menu_listado_empleados" />
+    </group>
+
+    <item android:title="@string/menu_opciones_salida">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_menu_logout"
+                android:title="@string/menu_cerrar_sesion" />
+        </menu>
+    </item>
+
+</menu>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".actividad.GerenteActivity"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/linear_padre"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/crema_fondo"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+        <LinearLayout
+            android:id="@+id/linear_hijo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/img_logo_central"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:src="@drawable/hotel_bg"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/txt_titulo_gerente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/titulo_panel_gerente"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/burdeos"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/txt_welcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/mensaje_bienvenida_sistema"
+                android:textSize="16sp"
+                android:textColor="@color/gris_suave"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="24dp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp">
+
+                <LinearLayout style="@style/FilaTarjetasPanel">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card_ocupacion"
+                        style="@style/TarjetaPanel">
+
+                        <LinearLayout style="@style/TarjetaPanelContenido">
+
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/txt_card_ocupacion"
+                                style="@style/TarjetaPanelCifra"
+                                tools:text="11/500" />
+
+                            <com.google.android.material.textview.MaterialTextView
+                                style="@style/TarjetaPanelEtiqueta"
+                                android:text="@string/card_ocupacion" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card_tareas"
+                        style="@style/TarjetaPanel">
+
+                        <LinearLayout style="@style/TarjetaPanelContenido">
+
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/txt_card_tareas"
+                                style="@style/TarjetaPanelCifra"
+                                tools:text="13" />
+
+                            <com.google.android.material.textview.MaterialTextView
+                                style="@style/TarjetaPanelEtiqueta"
+                                android:text="@string/card_tareas_pendientes" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+
+                <LinearLayout style="@style/FilaTarjetasPanel">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card_empleados"
+                        style="@style/TarjetaPanel">
+
+                        <LinearLayout style="@style/TarjetaPanelContenido">
+
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/txt_card_empleados"
+                                style="@style/TarjetaPanelCifra"
+                                tools:text="8" />
+
+                            <com.google.android.material.textview.MaterialTextView
+                                style="@style/TarjetaPanelEtiqueta"
+                                android:text="@string/card_empleados" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card_encuestas"
+                        style="@style/TarjetaPanel">
+
+                        <LinearLayout style="@style/TarjetaPanelContenido">
+
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/txt_card_encuestas"
+                                style="@style/TarjetaPanelCifra"
+                                tools:text="4,2" />
+
+                            <com.google.android.material.textview.MaterialTextView
+                                style="@style/TarjetaPanelEtiqueta"
+                                android:text="@string/card_media_encuestas" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        app:headerLayout="@layout/nav_header"
+        app:itemIconTint="@color/burdeos"
+        android:background="@color/white"
+        app:menu="@menu/menu_drawer_gerente" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

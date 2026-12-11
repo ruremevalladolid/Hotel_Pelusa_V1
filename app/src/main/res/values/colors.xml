@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="crema_fondo">#F5F5DC</color>
+    <color name="crema_claro">#FAF9E8</color>
+
+    <color name="burdeos">#8C2F39</color>
+    <color name="burdeos_oscuro">#5E1E26</color>
+    <color name="burdeos_claro">#C97B84</color>
+
+    <color name="oro_viejo">#B08D3F</color>
+    <color name="oro_claro">#D4B36A</color>
+
+    <color name="verde_hotel">#4F7A4A</color>
+
+    <color name="gris_texto">#2B2B2B</color>
+    <color name="gris_suave">#777777</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

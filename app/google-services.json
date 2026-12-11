@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "373922296497",
+    "firebase_url": "https://hotelpelusa-default-rtdb.firebaseio.com",
+    "project_id": "hotelpelusa",
+    "storage_bucket": "hotelpelusa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373922296497:android:5b7572dedf4470a937e890",
+        "android_client_info": {
+          "package_name": "com.example.hotel_pelusa_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCBBZ8KGUZ4u2ckBmHPaPbm7_sNMSRfOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

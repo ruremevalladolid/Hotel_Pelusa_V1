@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layout_gestion_empleados"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF9E8"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".actividad.GestionEmpleadosActivity">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/txt_titulo_gestion_empleados"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="20dp"
+        android:text="@string/titulo_gestion_empleados_listado"
+        android:textAlignment="center"
+        android:textColor="@color/burdeos"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_empleados"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="2dp"
+        tools:listitem="@layout/item_empleado"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_agregar_empleado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#56D67E"
+        android:text="@string/btn_anadir_nuevo_empleado"
+        android:textColor="@android:color/white" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_volver_gestion_empleados"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/burdeos"
+        android:text="@string/btn_volver_mayus_gestion_empleados"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
